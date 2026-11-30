@@ -9,7 +9,7 @@ authors:
   - Hammarstrand
 # Must be real https:// URLs; the build fails on placeholders.
 code: https://github.com/PaulineNasslander/J3PA
-# paper: <arxiv_link> # Link to the paper. TODO add arxive link https
+paper: https://arxiv.org/abs/2611.35165 # Link to the paper. TODO add arxive link https
 links:
   - label: Models
     url: https://huggingface.co/collections/Zenseact/j3pa
@@ -126,4 +126,13 @@ Under linear probing, J3PA-1B clearly outperforms state-of-the-art self-supervis
 
 # BibTeX
 ```bibtex
+@misc{nässlander2026j3papredictiveapproachselfsupervised,
+      title={J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds}, 
+      author={Pauline Nässlander and Willem Verbeke and Adam Lilja and Fredrik Kahl and Lars Hammarstrand},
+      year={2026},
+      eprint={2611.35165},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.35165}, 
+}
 ```
