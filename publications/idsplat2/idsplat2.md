@@ -84,7 +84,7 @@ We evaluate on the Waymo Open Dataset (WOD) and PandaSet, against annotation-fre
   <source src="images/recon_collage_788.mp4" type="video/mp4">
 </video>
 
-The main setting is the eight-scene OmniRe split of WOD, chosen for its many pedestrians and other dynamic objects. Three front cameras are used at half resolution, and every tenth frame is held out for novel view synthesis (NVS). DPSNR is the PSNR inside the image regions of moving pedestrians and vehicles. Among annotation-free methods, IDSplat2 has the best reconstruction and NVS on every metric. At held-out frames it also scores above the methods that use ground-truth boxes, including OmniRe with its SMPL bodies. Compared with IDSplat, pedestrian DPSNR at held-out frames increases from 25.50 to 27.60 dB, while vehicles, which keep the IDSplat representation, remain similar.
+The main setting is the eight-scene OmniRe split of WOD, chosen for its many pedestrians and other dynamic objects. Three front cameras are used at half resolution, and every tenth frame is held out for novel view synthesis (NVS). DPSNR is the PSNR inside the image regions of moving pedestrians and vehicles. Among annotation-free methods, IDSplat2 has the best reconstruction and NVS on every metric. At held-out frames it also scores above the methods that use ground-truth boxes, including OmniRe with its SMPL bodies. 
 
 <style>
 .pub-table-wrap .rank-1 { background: rgb(255, 179, 179) !important; }
@@ -130,8 +130,6 @@ To be controllable, a pedestrian must be reconstructed as one instance whose sha
   <img style="width: 40%; margin: 0 auto; mix-blend-mode: multiply; margin: 0 auto;" src="images/fig_motion_masks.png"/>
   <figcaption>Rendered instance masks at a held-out frame t and the two neighbouring training frames, with the projected body skeleton at t.</figcaption>
 </figure>
-
-The body model also improves pedestrian geometry. On the lidar points of pedestrians at held-out sweeps, the median squared depth error drops from 0.073 to 0.010 m² and the Chamfer distance from 0.20 to 0.10 m² compared with IDSplat. On PandaSet, where pedestrians cover a small part of the image, the full-image metrics match IDSplat and pedestrian DPSNR increases from 23.11 to 23.46 dB. In the ablations, replacing the posable body with a rigid instance (no LBS) causes the largest drop in pedestrian DPSNR, from 27.60 to 26.30 dB.
 
 ## Downstream perception
 
