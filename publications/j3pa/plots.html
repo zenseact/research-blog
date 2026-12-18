@@ -112,11 +112,11 @@ button.j3pa-plot-key[aria-pressed="false"] {
   var VOXELS = ['20 cm', null, null, '8 cm', null, null, '4 cm'];
   var SPEED = [
     { name: 'J3PA-Small', params: '42M', color: '#e8559b', marker: 'diamond',
-      pts: [[68, 73.2], [76, 74.3], [90, 75.0], [118, 75.5], [142, 75.5], [160, 75.5], [183, 75.4]] },
+      pts: [[46, 75.3], [55, 76.3], [69, 77.2], [95, 77.8], [118, 77.8], [135, 77.7], [158, 77.7]] },
     { name: 'J3PA-Large', params: '135M', color: ARROW, marker: 'triangle',
-      pts: [[113, 76.0], [134, 77.1], [168, 78.0], [231, 78.8], [284, 78.9], [328, 78.8], [384, 78.9]] },
+      pts: [[91, 78.3], [112, 79.6], [145, 80.4], [206, 81.1], [260, 81.2], [301, 81.1], [357, 81.1]] },
     { name: 'J3PA-1B', params: '1.0B', color: OURS, marker: 'circle',
-      pts: [[252, 75.7], [317, 79.3], [422, 81.8], [623, 83.0], [808, 83.2], [949, 83.2], [1142, 83.2]] },
+      pts: [[236, 75.7], [302, 79.3], [410, 81.8], [615, 83.0], [805, 83.2], [947, 83.2], [1144, 83.2]] },
     { name: 'Utonia', params: '137M', color: BASE, marker: 'square', dash: '5 3',
       pts: [[222, 57.1], [267, 62.5], [335, 68.5], [470, 72.9], [588, 74.0], [679, 73.5], [784, 72.5]] },
   ];
@@ -338,7 +338,7 @@ button.j3pa-plot-key[aria-pressed="false"] {
 
     state = setupCard(card, function (svg, W, st) {
       var ml = 46, mr = 14, mt = 6, mb = 40;
-      var lo = Math.log10(55), hi = Math.log10(1400);
+      var lo = Math.log10(40), hi = Math.log10(1400);
       var sx = function (v) { return ml + (Math.log10(v) - lo) / (hi - lo) * (W - ml - mr); };
       var y0 = 55, y1 = 86;
       var sy = function (v) { return mt + (y1 - v) / (y1 - y0) * (HEIGHT - mt - mb); };
